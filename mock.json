@@ -1,0 +1,152 @@
+{
+  "dashboardStats": [
+    {
+      "label": "CULTIVATION LEVEL",
+      "value": "Foundation Establishment",
+      "description": "SOUL REFINEMENT PROGRESS",
+      "intent": "positive",
+      "icon": "gear",
+      "direction": "up"
+    },
+    {
+      "label": "SPIRITUAL ENERGY",
+      "value": "7842 points",
+      "description": "MYSTICAL POWER ACCUMULATED",
+      "intent": "positive",
+      "icon": "proccesor",
+      "direction": "up"
+    },
+    {
+      "label": "TRIBULATION SURVIVED",
+      "value": "3",
+      "description": "HEAVENLY LIGHTNING OVERCOME",
+      "intent": "neutral",
+      "icon": "boom",
+      "tag": "Next at Rank 9"
+    }
+  ],
+  "chartData": {
+    "week": [
+      { "date": "Mon", "cultivation": 5000, "demons": 12, "treasures": 8 },
+      { "date": "Tue", "cultivation": 7500, "demons": 15, "treasures": 12 },
+      { "date": "Wed", "cultivation": 6200, "demons": 8, "treasures": 14 },
+      { "date": "Thu", "cultivation": 8900, "demons": 22, "treasures": 18 },
+      { "date": "Fri", "cultivation": 4500, "demons": 5, "treasures": 7 },
+      { "date": "Sat", "cultivation": 9200, "demons": 18, "treasures": 20 },
+      { "date": "Sun", "cultivation": 6800, "demons": 12, "treasures": 11 }
+    ],
+    "month": [
+      { "date": "Week 1", "cultivation": 32000, "demons": 50, "treasures": 40 },
+      { "date": "Week 2", "cultivation": 45000, "demons": 65, "treasures": 55 },
+      { "date": "Week 3", "cultivation": 38000, "demons": 48, "treasures": 42 },
+      { "date": "Week 4", "cultivation": 51000, "demons": 72, "treasures": 68 }
+    ],
+    "year": [
+      { "date": "Spring", "cultivation": 180000, "demons": 250, "treasures": 180 },
+      { "date": "Summer", "cultivation": 220000, "demons": 320, "treasures": 240 },
+      { "date": "Autumn", "cultivation": 195000, "demons": 280, "treasures": 210 },
+      { "date": "Winter", "cultivation": 240000, "demons": 350, "treasures": 280 }
+    ]
+  },
+  "rebelsRanking": [
+    {
+      "id": 1,
+      "name": "SWORD SAINT",
+      "handle": "@XianjunMaster",
+      "streak": "9 TIER ADVANCEMENT",
+      "points": 2850,
+      "avatar": "/avatars/user_krimson.png",
+      "featured": true,
+      "subtitle": "HEAVENLY IMMORTAL - Peak State"
+    },
+    {
+      "id": 2,
+      "name": "DEMON SLAYER",
+      "handle": "@DaoSeeker",
+      "streak": "",
+      "points": 2420,
+      "avatar": "/avatars/user_mati.png"
+    },
+    {
+      "id": 3,
+      "name": "MYSTIC ALCHEMIST",
+      "handle": "@PillMaster",
+      "streak": "",
+      "points": 1950,
+      "avatar": "/avatars/user_pek.png"
+    },
+    {
+      "id": 4,
+      "name": "VOID WALKER",
+      "handle": "@ShadowSeeker",
+      "streak": "",
+      "points": 1420,
+      "avatar": "/avatars/user_joyboy.png"
+    }
+  ],
+  "securityStatus": [
+    {
+      "title": "GOLDEN CORES",
+      "value": "4/4",
+      "status": "[STABLE]",
+      "variant": "success"
+    },
+    {
+      "title": "IMMORTAL ASCENSION",
+      "value": "98.5%",
+      "status": "[PROGRESSING]",
+      "variant": "success"
+    },
+    {
+      "title": "HEAVENLY TRIBULATION",
+      "value": "INCOMING",
+      "status": "[7 DAYS]",
+      "variant": "warning"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "title": "CULTIVATION BREAKTHROUGH",
+      "message": "You have successfully reached Core Formation stage. Spiritual energy increased by 50%.",
+      "timestamp": "2024-07-10T13:39:00Z",
+      "type": "success",
+      "read": false,
+      "priority": "medium"
+    },
+    {
+      "id": "notif-2",
+      "title": "DEMON INVASION ALERT",
+      "message": "A surge of demonic energy detected near the Sacred Mountain. Sect disciples dispatched.",
+      "timestamp": "2024-07-10T13:35:00Z",
+      "type": "info",
+      "read": false,
+      "priority": "high"
+    },
+    {
+      "id": "notif-3",
+      "title": "HERB GARDEN MATURED",
+      "message": "Thousand-Year Ginseng and Heavenly Lotus are ready for harvest.",
+      "timestamp": "2024-07-10T12:15:00Z",
+      "type": "info",
+      "read": true,
+      "priority": "medium"
+    },
+    {
+      "id": "notif-4",
+      "title": "FORBIDDEN TECHNIQUE UNLOCKED",
+      "message": "Ancient scroll discovered: Secret of the Void. Forbidden Knowledge +25.",
+      "timestamp": "2024-07-10T11:45:00Z",
+      "type": "success",
+      "read": true,
+      "priority": "high"
+    }
+  ],
+  "widgetData": {
+    "location": "The Celestial Realm",
+    "timezone": "Heavenly Time",
+    "temperature": "Temperate",
+    "weather": "Spiritual Energy Abundant",
+    "date": "Year of the Dragon - Month of Cultivation"
+  }
+}
